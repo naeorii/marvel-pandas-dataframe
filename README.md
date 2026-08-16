@@ -1,4 +1,4 @@
-# 🦸‍♂️ Marvel Data Analysis with Pandas & Matplotlib
+# Marvel Data Analysis with Pandas & Matplotlib
 
 Este repositório contém um projeto prático e focado na resolução de exercícios de **Análise e Manipulação de Dados** utilizando a biblioteca **Pandas**, com dados de personagens do universo Marvel.
 
